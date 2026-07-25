@@ -1,0 +1,4 @@
+**/bin/
+**/obj/
+**/roadmap.db
+.git/

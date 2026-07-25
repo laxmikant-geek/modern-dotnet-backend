@@ -1,0 +1,6 @@
+@Roadmap.Api_HostAddress = http://localhost:5152
+
+GET {{Roadmap.Api_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
